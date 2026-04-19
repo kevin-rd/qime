@@ -1,0 +1,73 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Xcode / Swift
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj.bak
+
+# CocoaPods（暂未使用，预防）
+Pods/
+
+# Carthage（暂未使用，预防）
+Carthage/Build/
+
+# fastlane（暂未使用，预防）
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# librime 构建产物（巨大，不进 git）
+vendor/librime/src/
+vendor/librime/output/
+vendor/librime/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志与临时
+*.log
+tmp/
+.tmp/
+
+# 运行时数据（不应该出现在仓库，但防一手）
+*.userdb
+*.userdb/
+
+# 个人备忘（如果未来想加）
+NOTES.local.md
